@@ -16,7 +16,7 @@ TypeBehind is a depth-aware image text layering prototype built as a feature ext
 
 TypeBehind uses a hybrid Python backend and browser-side HTML5 Canvas architecture so heavy ML inference runs only once while visual editing stays real-time.
 
-
+```text
 +-------------------------------------------------------------------+
 |                        User (Web Browser)                         |
 +---------------------------------+---------------------------------+
@@ -53,20 +53,20 @@ TypeBehind uses a hybrid Python backend and browser-side HTML5 Canvas architectu
 |                          Output Layer                             |
 |  - Redraws canvas without guide box and exports full-res PNG      |
 +-------------------------------------------------------------------+
-
+```
 
 ## Data Flow Diagram (DFD)
 
 ### Level 0 (Context Diagram)
 
-
+```text
   [ User ] ---( Original Image + Text Actions )---> ( TypeBehind System )
   [ User ] <--( Live Preview + Full-Res PNG )-----  ( TypeBehind System )
-
+```
 
 ### Level 1 (Detailed Data Flow)
 
-
+```text
 1. [User]
      |
      | (1) Uploads PNG/JPG/JPEG image
@@ -89,7 +89,7 @@ TypeBehind uses a hybrid Python backend and browser-side HTML5 Canvas architectu
      | (7) Clean canvas redraw (guides hidden)
      v
 6. (PNG Export) ---> [User Downloads typebehind_output.png at Original Resolution]
-
+```
 
 ## Tech Stack
 
